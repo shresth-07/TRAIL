@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "62a81ff7-e7e7-47c2-99c7-1613cfc16d68",
+      "email": "user_1754737677@example.com",
+      "passwordHash": "$2b$10$79QbqKNKclwAochzeOW0H.QZBjjcttYtdV3M1emuAZAOLZ9hbHq3W",
+      "role": "user",
+      "createdAt": "2025-08-09T11:07:57.466Z"
+    }
+  ]
+}
